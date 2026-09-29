@@ -34,25 +34,25 @@ const Expertise = () => {
         viewport={{ once: true }}
         transition={{ duration: 0.6 }}
       >
-        <h2 className="text-2xl md:text-3xl font-bold mb-8 flex items-center gap-3">
-          <span className="w-8 h-[2px] bg-cyan-500 rounded-full"></span>
+        <h2 className="text-2xl md:text-3xl font-bold mb-8 flex items-center gap-3 text-cloud-900">
+          <span className="w-8 h-[2px] bg-blue-500 rounded-full"></span>
           Core Expertise
         </h2>
         
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
           {expertiseData.map((exp, index) => (
-            <div key={index} className="glass-panel p-6 hover:border-slate-600/50 transition-colors">
+            <div key={index} className="glass-panel p-6 hover:border-cloud-300 transition-colors">
               <div className="flex items-center gap-3 mb-4">
-                <div className="p-2 bg-slate-800 rounded-lg border border-slate-700">
+                <div className="p-2 bg-cloud-50 rounded-lg border border-cloud-200">
                   {exp.icon}
                 </div>
-                <h3 className="text-lg font-semibold text-slate-200">{exp.category}</h3>
+                <h3 className="text-lg font-semibold text-cloud-900">{exp.category}</h3>
               </div>
               <div className="flex flex-wrap gap-2">
                 {exp.skills.map((skill, sIdx) => (
                   <span 
                     key={sIdx} 
-                    className="px-3 py-1 text-sm bg-slate-800/80 text-slate-300 border border-slate-700 rounded-md"
+                    className="px-3 py-1 text-sm bg-white text-cloud-600 border border-cloud-200 rounded-md shadow-sm"
                   >
                     {skill}
                   </span>

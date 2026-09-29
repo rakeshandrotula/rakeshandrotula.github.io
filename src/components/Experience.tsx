@@ -4,27 +4,39 @@ import { Briefcase } from 'lucide-react';
 
 const experiences = [
   {
+    role: "Director – Product Development",
+    company: "HCA Healthcare",
+    period: "Jul 2026 – Present",
+    location: "Hyderabad",
+    bullets: [
+      "HealthTrust Supply Chain: $30-35B annual inventory across 180+ hospitals — end-to-end tracking, barcode scanning, Pyxis integration for patient-level drug administration.",
+      "Nurse Workforce Platforms: 100K+ nurse “Hire-to-Retire” platform with 45K monthly transactions; credentialing, gap analysis, barcode-enabled shift planning enabling 6-week advance scheduling.",
+      "Facility & Support Services: Blueprint repository and asset management with automated maintenance workflows for proactive site technician notification.",
+      "EHR-Integrated Online Scheduling: Diagnostic scheduling integrated with hospital EHRs; automated reminders (T-10, T-5, T-2) reduced patient no-shows from 40-45% to 25-30%.",
+      "Operating Model Consolidation: Architected 3 standardized operating models (BAU, Modernization, Enhancements) establishing SOPs, governance, and capability boundaries for Hyderabad GCC."
+    ]
+  },
+  {
     role: "Head of Product Engineering",
     company: "Experian",
-    period: "May 2024 – Present",
-    location: "Hyderabad (GIC)",
+    period: "May 2024 – Jun 2026",
+    location: "Hyderabad (Global Innovation Center)",
     bullets: [
-      "Increased customer adoption by 53% (30K → 46K) through data-driven enhancements and high-velocity A/B testing.",
-      "Architected and deployed a GenAI Virtual Assistant using RAG, reducing support volume by 600K+ calls/month.",
-      "Avoided $228K/year in infrastructure costs by leveraging cross-region Neptune DB deployments.",
-      "Mentored engineers, led tech talks, and fostered a culture of ownership and continuous improvement.",
-      "Implementing ML-based personalization and Gen AI use cases for predictive user flows."
+      "Product Growth: Increased customer adoption by 53% (30K → 46K) through data-driven enhancements and high-velocity A/B testing.",
+      "AI Transformation: Architected and deployed a GenAI Virtual Assistant using RAG, reducing support volume by 600K+ calls/month.",
+      "Score-Reporting AI Summarization: Built a high-concurrency AI summarization engine enabling thousands of simultaneous users to instantly digest complex financial metrics.",
+      "Cost Governance: Avoided $19K/month ($228K/year) via cross-region Neptune DB; reduced cloud spends 15% via EC2 to EKS/ECS Fargate migrations.",
+      "Engineering Culture & Talent: Mentored engineers and interns, led tech talks, championed analytics-driven development."
     ]
   },
   {
     role: "Engineering Manager",
     company: "Outplay",
-    period: "May 2022 – Apr 2024",
+    period: "May 2022 – May 2024",
     location: "Hyderabad",
     bullets: [
-      "Led a 40-member team for a multi-tenant SaaS platform serving 1M+ users.",
-      "Implemented microservices and Kafka for real-time event processing.",
-      "Strengthened CI/CD pipelines and automated testing, resulting in a 30% reduction in production defect leakage."
+      "SaaS Scale: Led 40-member team on a multi-tenant SaaS platform for 1M+ users with Kafka-driven microservices for real-time event processing.",
+      "Quality & Delivery: Strengthened CI/CD pipelines and automated testing, achieving 30% reduction in production defect leakage; mentored senior engineers."
     ]
   },
   {
@@ -33,8 +45,8 @@ const experiences = [
     period: "Nov 2021 – May 2022",
     location: "Hyderabad",
     bullets: [
-      "Designed and architected an API-first, event-driven system for real-time transactions.",
-      "Converted legacy ETL packages into scalable RESTful services using a modern architectural approach."
+      "Architected and optimized a hospital payment transaction processing system; achieved 15% performance improvement through query tuning and database optimization.",
+      "Designed API-first, event-driven microservices for real-time transactions at scale."
     ]
   },
   {
@@ -43,9 +55,9 @@ const experiences = [
     period: "Dec 2014 – Nov 2021",
     location: "Hyderabad",
     bullets: [
-      "Migrated legacy .NET applications to microservices and containerized them for deployment on Azure.",
-      "Delivered enterprise-grade Azure PaaS solutions and developed mobile applications using Xamarin.",
-      "Implemented workflow automation and alert systems using MS Teams to improve team communication and response times."
+      "Cloud Migration & Modernization: Migrated 2 legacy monolithic .NET applications into 6 cloud-native microservices hosted on Azure App Services.",
+      "Enterprise Azure Solutions: Delivered enterprise-grade Azure PaaS solutions and cross-platform mobile applications (Xamarin).",
+      "Automation & Team Productivity: Built MS Teams workflow automation and intelligent alert systems, enabling 24/7 operational visibility."
     ]
   },
   {
@@ -54,9 +66,8 @@ const experiences = [
     period: "Sep 2011 – Dec 2014",
     location: "Hyderabad",
     bullets: [
-      "Developed scalable web applications using ASP.NET MVC and SQL Server.",
-      "Modernized legacy VB6 apps into .NET Windows applications.",
-      "Built notification systems for print order workflows."
+      "Built scalable web applications (ASP.NET MVC, SQL Server) for fund management; modernized legacy VB6 apps to .NET.",
+      "Developed automated notification systems for print order workflows."
     ]
   },
   {
@@ -65,7 +76,7 @@ const experiences = [
     period: "Aug 2006 – Sep 2011",
     location: "Hyderabad",
     bullets: [
-      "Developed Windows and Web applications using .NET framework."
+      "Developed enterprise Windows and Web applications using the .NET framework supporting internal business operations."
     ]
   }
 ];
@@ -79,33 +90,33 @@ const Experience = () => {
         viewport={{ once: true }}
         transition={{ duration: 0.6 }}
       >
-        <h2 className="text-2xl md:text-3xl font-bold mb-8 flex items-center gap-3">
-          <span className="w-8 h-[2px] bg-cyan-500 rounded-full"></span>
+        <h2 className="text-2xl md:text-3xl font-bold mb-8 flex items-center gap-3 text-cloud-900">
+          <span className="w-8 h-[2px] bg-blue-500 rounded-full"></span>
           Professional Experience
         </h2>
         
-        <div className="space-y-8 relative before:absolute before:inset-0 before:ml-5 before:-translate-x-px md:before:ml-[8.5rem] md:before:translate-x-0 before:h-full before:w-0.5 before:bg-gradient-to-b before:from-transparent before:via-slate-700 before:to-transparent">
+        <div className="space-y-8 relative before:absolute before:inset-0 before:ml-5 before:-translate-x-px md:before:ml-[8.5rem] md:before:translate-x-0 before:h-full before:w-0.5 before:bg-gradient-to-b before:from-transparent before:via-cloud-300 before:to-transparent">
           {experiences.map((exp, idx) => (
             <div key={idx} className="relative flex items-center justify-between md:justify-normal md:odd:flex-row-reverse group is-active">
               
-              <div className="flex items-center justify-center w-10 h-10 rounded-full border border-slate-700 bg-slate-800 text-slate-400 group-hover:text-cyan-400 group-hover:border-cyan-500/50 shadow shrink-0 md:order-1 md:group-odd:-translate-x-1/2 md:group-even:translate-x-1/2 transition-colors z-10">
+              <div className="flex items-center justify-center w-10 h-10 rounded-full border border-cloud-300 bg-white text-cloud-500 group-hover:text-blue-600 group-hover:border-blue-500/50 shadow shrink-0 md:order-1 md:group-odd:-translate-x-1/2 md:group-even:translate-x-1/2 transition-colors z-10">
                 <Briefcase className="w-4 h-4" />
               </div>
               
-              <div className="w-[calc(100%-4rem)] md:w-[calc(50%-2.5rem)] glass-panel p-6 hover:border-slate-600/50 transition-colors">
+              <div className="w-[calc(100%-4rem)] md:w-[calc(50%-2.5rem)] glass-panel bg-white p-6 hover:border-cloud-300 transition-colors">
                 <div className="flex flex-col xl:flex-row xl:items-baseline xl:justify-between mb-2 gap-2">
-                  <h3 className="font-bold text-slate-200 text-lg">{exp.role}</h3>
-                  <span className="text-sm font-medium text-cyan-500 bg-cyan-500/10 px-2 py-0.5 rounded w-fit whitespace-nowrap lg:shrink-0">
+                  <h3 className="font-bold text-cloud-900 text-lg">{exp.role}</h3>
+                  <span className="text-sm font-medium text-blue-700 bg-blue-100 px-2 py-0.5 rounded w-fit whitespace-nowrap lg:shrink-0">
                     {exp.period}
                   </span>
                 </div>
-                <div className="text-slate-400 font-medium mb-4">
-                  {exp.company} <span className="text-slate-600 px-1">•</span> <span className="text-sm">{exp.location}</span>
+                <div className="text-cloud-600 font-medium mb-4">
+                  {exp.company} <span className="text-cloud-400 px-1">•</span> <span className="text-sm">{exp.location}</span>
                 </div>
                 <ul className="space-y-2">
                   {exp.bullets.map((bullet, bIdx) => (
-                    <li key={bIdx} className="text-slate-400 text-sm leading-relaxed flex items-start gap-2">
-                      <span className="w-1.5 h-1.5 rounded-full bg-slate-600 mt-1.5 shrink-0 group-hover:bg-cyan-500/50 transition-colors"></span>
+                    <li key={bIdx} className="text-cloud-700 text-sm leading-relaxed flex items-start gap-2">
+                      <span className="w-1.5 h-1.5 rounded-full bg-cloud-400 mt-1.5 shrink-0 group-hover:bg-blue-500/50 transition-colors"></span>
                       <span>{bullet}</span>
                     </li>
                   ))}
