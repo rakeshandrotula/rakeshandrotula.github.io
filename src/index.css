@@ -1,26 +1,88 @@
 @import "tailwindcss";
 
 @theme {
-  --font-sans: 'Roboto', sans-serif;
-  --font-serif: Georgia, Cambria, 'Times New Roman', Times, serif;
-  --color-cloud-50: #f8fafc;
-  --color-cloud-100: #f1f5f9;
-  --color-cloud-200: #e2e8f0;
-  --color-cloud-500: #64748b;
-  --color-cloud-800: #1e293b;
-  --color-cloud-900: #0f172a;
+  --font-sans: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-serif: 'Newsreader', Georgia, Cambria, 'Times New Roman', Times, serif;
+
+  /* Warm editorial ivory neutrals */
+  --color-ivory-50: #f6f4ef;
+  --color-ivory-100: #efebe2;
+  --color-ivory-200: #e2dcd0;
+  --color-ivory-300: #d1c8b8;
+
+  /* Deep executive obsidian navy */
+  --color-obsidian-950: #091220;
+  --color-obsidian-900: #0c1829;
+  --color-obsidian-800: #14253d;
+  --color-obsidian-700: #1f3656;
+
+  /* Slate reading inks */
+  --color-ink-700: #2e3b4e;
+  --color-ink-500: #516072;
+  --color-ink-400: #707f91;
+
+  /* Restrained burnished brass / gold accent */
+  --color-brass-50: #f7f1e3;
+  --color-brass-100: #ede1c5;
+  --color-brass-300: #d2b372;
+  --color-brass-400: #c4a059;
+  --color-brass-500: #a6823e;
+  --color-brass-600: #87672e;
 }
 
 @layer base {
-  body {
-    @apply bg-cloud-50 text-cloud-800 font-sans antialiased;
+  html {
+    scroll-behavior: smooth;
+    background-color: var(--color-ivory-50);
   }
-  
+
+  body {
+    @apply bg-ivory-50 text-ink-700 font-sans antialiased;
+  }
+
   h1, h2, h3, h4, h5, h6 {
-    @apply text-cloud-900 font-serif font-bold tracking-tight;
+    @apply text-obsidian-900 font-serif tracking-tight;
+  }
+
+  ::selection {
+    background-color: #14253d;
+    color: #f6f4ef;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-brass-500);
+    outline-offset: 2px;
   }
 }
 
-.glass-panel {
-  @apply bg-white/70 backdrop-blur-md border border-white/40 rounded-2xl shadow-lg;
+.exec-card {
+  background-color: #ffffff;
+  border: 1px solid var(--color-ivory-200);
+  border-radius: 0.75rem;
+  box-shadow: 0 1px 2px rgba(12, 24, 41, 0.04);
+  transition: border-color 0.25s ease, box-shadow 0.25s ease, transform 0.25s ease;
+}
+
+.exec-card:hover {
+  border-color: var(--color-ivory-300);
+  box-shadow: 0 10px 30px -14px rgba(12, 24, 41, 0.14);
+}
+
+.exec-eyebrow {
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--color-brass-600);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.section-rule {
+  display: inline-block;
+  width: 2rem;
+  height: 1.5px;
+  background-color: var(--color-brass-500);
 }
