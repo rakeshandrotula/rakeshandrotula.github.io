@@ -1,12 +1,14 @@
 import React from 'react';
 import Hero from './components/Hero';
-import CareerHighlights from './components/CareerHighlights';
+import CaseStudies from './components/CaseStudies';
 import Expertise from './components/Expertise';
 import Experience from './components/Experience';
 import Projects from './components/Projects';
-import Footer from './components/Footer';
 import LinkedInPosts from './components/LinkedInPosts';
 import ProfilePDF from './components/ProfilePDF';
+import Contact from './components/Contact';
+import BeyondWork from './components/BeyondWork';
+import Footer from './components/Footer';
 
 function App() {
   return (
@@ -16,15 +18,17 @@ function App() {
         <div className="absolute top-[-10%] left-[-10%] w-[40%] h-[40%] rounded-full bg-blue-200/40 blur-[120px]"></div>
         <div className="absolute bottom-[-10%] right-[-10%] w-[40%] h-[40%] rounded-full bg-sky-200/40 blur-[120px]"></div>
       </div>
-      
-      <main className="max-w-5xl mx-auto px-6 py-12 md:py-20 space-y-24 md:space-y-32 relative z-10">
+
+      <main className="max-w-5xl mx-auto px-6 py-12 md:py-20 space-y-24 md:space-y-28 relative z-10">
         <Hero />
-        <CareerHighlights />
-        <ProfilePDF />
-        <LinkedInPosts />
-        <Expertise />
+        <CaseStudies />
         <Experience />
+        <Expertise />
         <Projects />
+        <LinkedInPosts />
+        <ProfilePDF />
+        <Contact />
+        <BeyondWork />
       </main>
       <Footer />
     </div>
