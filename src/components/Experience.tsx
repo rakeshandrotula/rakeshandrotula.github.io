@@ -4,79 +4,78 @@ import { Briefcase } from 'lucide-react';
 
 const experiences = [
   {
-    role: "Director – Product Development",
+    role: "Director – Software Engineering",
     company: "HCA Healthcare",
     period: "Jul 2026 – Present",
-    location: "Hyderabad",
+    location: "Hyderabad, India",
     bullets: [
-      "HealthTrust Supply Chain: $30-35B annual inventory across 180+ hospitals — end-to-end tracking, barcode scanning, Pyxis integration for patient-level drug administration.",
-      "Nurse Workforce Platforms: 100K+ nurse “Hire-to-Retire” platform with 45K monthly transactions; credentialing, gap analysis, barcode-enabled shift planning enabling 6-week advance scheduling.",
-      "Facility & Support Services: Blueprint repository and asset management with automated maintenance workflows for proactive site technician notification.",
-      "EHR-Integrated Online Scheduling: Diagnostic scheduling integrated with hospital EHRs; automated reminders (T-10, T-5, T-2) reduced patient no-shows from 40-45% to 25-30%.",
-      "Operating Model Consolidation: Architected 3 standardized operating models (BAU, Modernization, Enhancements) establishing SOPs, governance, and capability boundaries for Hyderabad GCC."
+      "Direct enterprise supply chain operations, inventory tracking, Pyxis-driven medication delivery, and facility asset logistics with predictive maintenance across 180+ hospitals.",
+      "Spearhead the clinical workforce platform for 100K+ nurses, processing 45K monthly transactions across credentialing and shift scheduling.",
+      "Architect EHR-integrated diagnostic scheduling solutions, leveraging multi-stage automated notifications to accelerate booking and payments.",
+      "Manage 7 Engineering Managers, leading a 16-person core platform engineering team governing 40+ microservices; own performance management, succession planning, and retention.",
+      "Establish DevSecOps security posture via automated SAST/DAST pipelines; resolve vulnerability scans within 48 hours and push hotfixes within 24 hours.",
+      "Pioneer spec-driven development using GenAI (GitHub Copilot, local Gemma) with human-in-the-loop review, parsing documentation into validated code specifications."
     ]
   },
   {
     role: "Head of Product Engineering",
     company: "Experian",
     period: "May 2024 – Jun 2026",
-    location: "Hyderabad (Global Innovation Center)",
+    location: "Hyderabad, India",
     bullets: [
-      "Product Growth: Increased customer adoption by 53% (30K → 46K) through data-driven enhancements and high-velocity A/B testing.",
-      "AI Transformation: Architected and deployed a GenAI Virtual Assistant using RAG, reducing support volume by 600K+ calls/month.",
-      "Score-Reporting AI Summarization: Built a high-concurrency AI summarization engine enabling thousands of simultaneous users to instantly digest complex financial metrics.",
-      "Cost Governance: Avoided $19K/month ($228K/year) via cross-region Neptune DB; reduced cloud spends 15% via EC2 to EKS/ECS Fargate migrations.",
-      "Engineering Culture & Talent: Mentored engineers and interns, led tech talks, championed analytics-driven development."
+      "Architected and deployed a GenAI virtual assistant (RAG) and a high-concurrency AI summarisation engine, cutting monthly support calls by 600K+.",
+      "Designed a real-time journey analytics pipeline (Snowplow, Snowflake, Fivetran, dbt, Mixpanel) with database-level consent enforcement to enable targeted user segmentation.",
+      "Converted native mobile apps to Flutter cross-platform architecture and migrated workloads to cross-region Neptune DB and AWS EKS/ECS Fargate.",
+      "Led 4 Engineering Managers, driving data-driven A/B testing, mentorship, university hiring, and optimized deployment cadences.",
+      "Led customer-facing product delivery, using customer feedback, support data, and A/B test results to prioritise the roadmap; ran performance management, succession planning, and retention for 4 Engineering Managers."
     ]
   },
   {
     role: "Engineering Manager",
     company: "Outplay",
     period: "May 2022 – May 2024",
-    location: "Hyderabad",
+    location: "Hyderabad, India",
     bullets: [
-      "SaaS Scale: Led 40-member team on a multi-tenant SaaS platform for 1M+ users with Kafka-driven microservices for real-time event processing.",
-      "Quality & Delivery: Strengthened CI/CD pipelines and automated testing, achieving 30% reduction in production defect leakage; mentored senior engineers."
+      "Delivered Kafka-driven microservices for real-time event processing on the multi-tenant SaaS platform.",
+      "Strengthened CI/CD pipelines and automated testing across engineering teams.",
+      "Worked directly with customers and support teams to resolve platform issues and shape the roadmap for a 1M+ user SaaS product.",
+      "Handled performance management, succession planning, and retention for a 40-member team, mentoring senior engineers toward leadership."
     ]
   },
   {
     role: "Technical Architect",
     company: "Coforge",
     period: "Nov 2021 – May 2022",
-    location: "Hyderabad",
+    location: "Hyderabad, India",
     bullets: [
-      "Architected and optimized a hospital payment transaction processing system; achieved 15% performance improvement through query tuning and database optimization.",
-      "Designed API-first, event-driven microservices for real-time transactions at scale."
+      "Architected and optimized a hospital payment transaction processing system; achieved 15% performance improvement via query tuning, DB optimization, and event-driven microservices."
     ]
   },
   {
     role: "Project Lead / Solution Architect",
     company: "Applied Info Services",
     period: "Dec 2014 – Nov 2021",
-    location: "Hyderabad",
+    location: "Hyderabad, India",
     bullets: [
-      "Cloud Migration & Modernization: Migrated 2 legacy monolithic .NET applications into 6 cloud-native microservices hosted on Azure App Services.",
-      "Enterprise Azure Solutions: Delivered enterprise-grade Azure PaaS solutions and cross-platform mobile applications (Xamarin).",
-      "Automation & Team Productivity: Built MS Teams workflow automation and intelligent alert systems, enabling 24/7 operational visibility."
+      "Migrated legacy .NET monoliths into 6 Azure microservices, reducing infrastructure costs and improving deployment velocity."
     ]
   },
   {
     role: "Programmer Analyst",
     company: "Franklin Templeton Investments",
     period: "Sep 2011 – Dec 2014",
-    location: "Hyderabad",
+    location: "Hyderabad, India",
     bullets: [
-      "Built scalable web applications (ASP.NET MVC, SQL Server) for fund management; modernized legacy VB6 apps to .NET.",
-      "Developed automated notification systems for print order workflows."
+      "Built scalable web applications (ASP.NET MVC, SQL Server) for fund management and modernized legacy VB6 applications to .NET."
     ]
   },
   {
     role: "IT Engineer",
     company: "CMC Ltd.",
     period: "Aug 2006 – Sep 2011",
-    location: "Hyderabad",
+    location: "Hyderabad, India",
     bullets: [
-      "Developed enterprise Windows and Web applications using the .NET framework supporting internal business operations."
+      "Developed enterprise Windows and Web applications using the .NET framework supporting internal business operations across multiple departments."
     ]
   }
 ];

@@ -1,5 +1,6 @@
 import React from 'react';
 import Hero from './components/Hero';
+import CareerHighlights from './components/CareerHighlights';
 import Expertise from './components/Expertise';
 import Experience from './components/Experience';
 import Projects from './components/Projects';
@@ -18,6 +19,7 @@ function App() {
       
       <main className="max-w-5xl mx-auto px-6 py-12 md:py-20 space-y-24 md:space-y-32 relative z-10">
         <Hero />
+        <CareerHighlights />
         <ProfilePDF />
         <LinkedInPosts />
         <Expertise />

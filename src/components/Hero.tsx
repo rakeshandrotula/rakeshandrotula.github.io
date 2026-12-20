@@ -27,22 +27,39 @@ const Hero = () => {
       >
         <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-blue-500/10 border border-blue-500/20 text-blue-600 text-sm font-medium">
           <span className="w-2 h-2 rounded-full bg-blue-500 animate-pulse"></span>
-          Director of Product Engineering
+          Director – Software Engineering | Head of Product Engineering
         </div>
         
         <h1 className="text-4xl md:text-6xl font-bold leading-tight text-cloud-900">
-          Building <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-600 to-sky-500">scalable teams</span> &<br /> 
-          high-availability <span className="text-transparent bg-clip-text bg-gradient-to-r from-sky-500 to-indigo-600">systems.</span>
+          Scaling <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-600 to-sky-500">Healthcare, Fintech</span> &<br /> 
+          high-availability <span className="text-transparent bg-clip-text bg-gradient-to-r from-sky-500 to-indigo-600">platforms.</span>
         </h1>
         
         <p className="text-cloud-600 text-lg md:text-xl max-w-2xl leading-relaxed">
-          I'm Rakesh Androtula, a visionary engineering leader currently managing a 90+ member organization. 
-          I specialize in scaling enterprise Fintech platforms serving 16M+ users and driving customer adoption 
-          through innovative GenAI solutions.
+          Technology executive with 20+ years leading large-scale Healthcare, Fintech, and SaaS platforms. 
+          Directing HCA Healthcare&apos;s core product portfolio across 180+ hospitals—covering clinical workforce management, 
+          supply chain, facility logistics, diagnostic integration, and shared platform services.
         </p>
 
+        <div className="flex flex-wrap gap-2.5 pt-1">
+          {[
+            "16M+ Active Users",
+            "180+ Hospitals",
+            "100K+ Nurses",
+            "600K+ Calls Reduced (GenAI)",
+            "100+ Global Team"
+          ].map((stat) => (
+            <span
+              key={stat}
+              className="px-3 py-1 text-xs font-semibold bg-white/80 text-cloud-700 border border-cloud-200 rounded-full shadow-sm"
+            >
+              {stat}
+            </span>
+          ))}
+        </div>
+
         <div className="flex flex-wrap gap-4 pt-4">
-          <a href="mailto:rakeshandrotula@gmail.com" className="flex items-center gap-2 px-6 py-3 bg-blue-600 hover:bg-blue-700 text-white rounded-lg font-medium transition-colors">
+          <a href="mailto:rakesh.androtula@gmail.com" className="flex items-center gap-2 px-6 py-3 bg-blue-600 hover:bg-blue-700 text-white rounded-lg font-medium transition-colors">
             <Mail className="w-4 h-4" />
             Get in touch
           </a>

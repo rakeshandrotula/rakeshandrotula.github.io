@@ -1,27 +1,67 @@
 import React from 'react';
 import { motion } from 'framer-motion';
-import { Server, Cpu, Code2, LineChart } from 'lucide-react';
+import { Server, Code2, LineChart, GraduationCap } from 'lucide-react';
 
 const expertiseData = [
   {
-    category: "Leadership & Scale",
-    icon: <LineChart className="w-5 h-5 text-indigo-400" />,
-    skills: ["Team Building (90+ org)", "Cost Governance", "Agile & OKRs", "Vendor Management"]
+    category: "Strategic Leadership",
+    icon: <LineChart className="w-5 h-5 text-indigo-500" />,
+    skills: [
+      "GCC Operating Models",
+      "Global Mandate Ownership",
+      "Operating Model Design",
+      "Team Building",
+      "Mentorship",
+      "Performance Management",
+      "Succession Planning",
+      "Talent Retention",
+      "Organisational Scaling",
+      "Stakeholder Communication",
+      "OKR Development & Execution",
+      "Budget & Resource Management"
+    ]
   },
   {
-    category: "Fintech & Architecture",
-    icon: <Server className="w-5 h-5 text-cyan-400" />,
-    skills: ["High-Availability Systems", "Microservices", "Kafka", "AWS / Cloud Native"]
+    category: "Technical Expertise",
+    icon: <Server className="w-5 h-5 text-cyan-500" />,
+    skills: [
+      "Cloud-Native Architecture (AWS, Azure, GCP)",
+      "Microservices & API Design",
+      "Kafka & Event Streaming",
+      "Gen AI/ML (RAG, AI Summarization)",
+      "CI/CD & DevSecOps",
+      "Kubernetes (EKS/ECS Fargate)",
+      "Docker, Linux, Windows",
+      "Azure App Services & .NET",
+      "Xamarin & Flutter",
+      "Dynatrace, Datadog, App Insights",
+      "Snowplow, Snowflake, Fivetran, dbt, Mixpanel",
+      "Spec-Driven Development",
+      "GitHub Copilot & Gemma4 (Ollama)"
+    ]
   },
   {
-    category: "AI & Engineering",
-    icon: <Code2 className="w-5 h-5 text-emerald-400" />,
-    skills: ["Generative AI & RAG", "Python", "TypeScript/Node.js", "CI/CD Automation"]
+    category: "Product & Operations",
+    icon: <Code2 className="w-5 h-5 text-emerald-500" />,
+    skills: [
+      "Agile, Lean & SAFe",
+      "Customer Engagement",
+      "Analytics & A/B Testing",
+      "Infrastructure Cost Optimisation",
+      "Deployment Cadence",
+      "Consent-Based Data Tracking",
+      "GDPR & CCPA Compliance"
+    ]
   },
   {
-    category: "Android Modding/OS",
-    icon: <Cpu className="w-5 h-5 text-orange-400" />,
-    skills: ["Custom ROMs", "GSI Flashing", "Kernel Testing", "AOSP"]
+    category: "Education & Certifications",
+    icon: <GraduationCap className="w-5 h-5 text-blue-600" />,
+    skills: [
+      "B.Tech. – Intell Engineering College (JNTU Hyderabad)",
+      "AZ-300: Microsoft Azure Architect Technologies",
+      "70-480: Programming in HTML5 with JS & CSS3",
+      "70-486: Developing ASP.NET MVC Web Applications"
+    ]
   }
 ];
 
